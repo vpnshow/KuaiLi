@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂快狸**
 >
-> [访问官网](https://eoht.net/serve/airport/kuaili) · [查看套餐与优惠](#kuaili-vpn-plans) · [查看拓扑与解锁](#kuaili-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/kuaili" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#kuaili-vpn-plans) · [查看拓扑与解锁](#kuaili-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年付小包 ¥120/年、30GB/月；希望按月付款可看 ¥15/月、50GB 的方案。
 > - **服务方式**：从 30GB 小包到 1TB 月度套餐，订阅兼容多种代理客户端，可按实际用量选择。
