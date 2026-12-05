@@ -1,6 +1,6 @@
 <a id="kuaili-vpn-review"></a>
 
-# 快狸(KuaiLi)VPN官网注册地址｜线路资料｜价格与套餐详解
+# 快狸机场（KuaiLi）VPN评测：官网入口、套餐优惠与线路拓扑
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/kuaili) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -10,11 +10,11 @@
 > <a href="https://eoht.net/serve/airport/kuaili" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#kuaili-vpn-plans) · [查看拓扑与解锁](#kuaili-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年付小包 ¥120/年、30GB/月；希望按月付款可看 ¥15/月、50GB 的方案。
-> - **服务方式**：从 30GB 小包到 1TB 月度套餐，订阅兼容多种代理客户端，可按实际用量选择。
-> - **优惠与证据**：专属码享全场 8 折，另有新老用户 9 折码；页面提供网络拓扑和流媒体解锁记录，**没有可判断实际速度的有效测速图**。
+> - **线路资料**：支持通用订阅。下方有网络拓扑与流媒体解锁记录，现有截图未记录节点下载速度。
+> - **优惠码**：`eoht66` 全场 8 折，年付小包用码后 ¥96/年。新老用户另有 9 折码 `kuaili996`。
 >
 
-快狸（KuaiLi）提供可导入兼容代理客户端的机场订阅，常见叫法包括“KuaiLi VPN”“快狸梯子”和“快狸机场”。本文整理套餐、网络拓扑和流媒体解锁记录，但当前没有可用于判断实际速度的有效测速图。
+快狸（KuaiLi）的周期套餐覆盖 30GB 至 1TB/月。下方的网络拓扑与流媒体解锁图可用于核对节点路径及平台识别地区，目前没有有效的下载测速图。
 
 <a id="kuaili-official-website"></a>
 
@@ -34,7 +34,7 @@
 
 - 页面列出的原生 IP 节点支持 **Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu** 等平台；
 - 可用于 **ChatGPT、Copilot、Gemini、TikTok** 等服务；
-- 兼容 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**；
+- 兼容 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**。拿到订阅地址后可[按设备查看客户端安装与订阅导入教程](https://eoht.net/serve/antiwall/summary)。
 - 节点覆盖香港、台湾、日本、新加坡、美国及其他页面所列地区。
 
 <a id="kuaili-vpn-plans"></a>
@@ -43,7 +43,7 @@
 
 > [!TIP]
 >
-> - **专属8折优惠码**（全场套餐）：`eoht66`
+> - **专属8折优惠码**（全场套餐）：`eoht66`。年付按表中年付价再打 8 折，例如 ¥120 的年付小包用码后为 ¥96。
 > - **新老用户 9 折优惠码**：`kuaili996`，适用套餐与实付金额以结算页为准。
 > - **新手建议**：轻度使用选**小狸基础版**，日常流媒体与 AI 工具推荐**灵狸标准版 / 夜狸强化版**。
 >
@@ -95,7 +95,7 @@
 
 当前页面只有网络拓扑和流媒体解锁记录，没有有效的实际测速图，因此不能据此判断本地速度。购买前应结合自己的运营商、地区和常用时段测试。
 
-还可比较同样提供低流量入门方案的[二猫云](https://eoht.net/serve/airport/2mao)和[一翻云](https://eoht.net/serve/airport/1fly)，并查看[机场三天测试指南](https://eoht.net/serve/routes/choose-guide)、[流媒体观影指南](https://eoht.net/streaming/summary)、[AI 使用指南](https://eoht.net/ai/summary)及[客户端教程汇总](https://eoht.net/serve/antiwall/summary)。
+还可比较同样提供低流量入门方案的[二猫云](https://eoht.net/serve/airport/2mao)和[一翻云](https://eoht.net/serve/airport/1fly)，并查看[机场三天测试指南](https://eoht.net/serve/routes/choose-guide)、[流媒体观影指南](https://eoht.net/streaming/summary)及[AI 使用指南](https://eoht.net/ai/summary)。
 
 [立即购买快狸套餐](https://eoht.net/serve/airport/kuaili)
 
