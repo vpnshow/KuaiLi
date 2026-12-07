@@ -10,11 +10,11 @@
 > <a href="https://eoht.net/serve/airport/kuaili" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#kuaili-vpn-plans) · [查看拓扑与解锁](#kuaili-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年付小包 ¥120/年、30GB/月；希望按月付款可看 ¥15/月、50GB 的方案。
-> - **线路资料**：支持通用订阅。下方有网络拓扑与流媒体解锁记录，现有截图未记录节点下载速度。
+> - **客户端**：提供通用订阅，支持 Clash、Sing-box 和 Shadowrocket 等客户端。
 > - **优惠码**：`eoht66` 全场 8 折，年付小包用码后 ¥96/年。新老用户另有 9 折码 `kuaili996`。
 >
 
-快狸（KuaiLi）的周期套餐覆盖 30GB 至 1TB/月。下方的网络拓扑与流媒体解锁图可用于核对节点路径及平台识别地区，目前没有有效的下载测速图。
+快狸（KuaiLi）的周期套餐覆盖 30GB 至 1TB/月。
 
 <a id="kuaili-official-website"></a>
 
@@ -24,13 +24,11 @@
 
 [立即购买快狸套餐](https://eoht.net/serve/airport/kuaili)
 
-**本页汇总快狸(KuaiLi)机场推广注册入口、套餐价格、优惠码、网络拓扑与解锁记录；购买前请以结算页信息为准。**
-
 <a id="kuaili-airport-overview"></a>
 
 ## 快狸(KuaiLi)VPN机场怎么样？线路特点、流媒体与适用人群
 
-**快狸(KuaiLi)** 提供 30GB 年付小包、50GB 月付小包及 100GB 至 1TB 的月度套餐，便于轻度用户与大流量用户分开比较。页面列有负载均衡、动态加速和晚高峰不限速保障；下方展示网络拓扑与解锁记录。
+**快狸(KuaiLi)** 提供 30GB 年付小包、50GB 月付小包及 100GB 至 1TB 的月度套餐，便于轻度用户与大流量用户分开比较。页面列有负载均衡、动态加速和晚高峰不限速保障。
 
 - 页面列出的原生 IP 节点支持 **Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu** 等平台；
 - 可用于 **ChatGPT、Copilot、Gemini、TikTok** 等服务；
@@ -67,18 +65,6 @@
 
 ![快狸(KuaiLi) 流媒体解锁图](https://i.eoht.net/airport/kuaili_fulltest.webp)
 
-**历史解锁图摘录**：图内时间为 **2026-06-27 15:11:12（CST）**，来源为本页已有 MiaoKo 基础流媒体检测截图，原始提供者未记录。页脚标注珠海联通 9Gbps 单线程、主端 4.3.3、喵速 4.7.0；下面摘录 VLESS 节点的延迟及部分平台结果。
-
-| 节点摘录 | TLS RTT | HTTPS 延迟 | Netflix | Disney+ | TikTok | OpenAI |
-| --- | --- | --- | --- | --- | --- | --- |
-| JP日本01 | 272ms | 1074ms | N/A | 解锁(JP) | 失败 | 解锁(JP) |
-| SG新加坡01 | 244ms | 1143ms | 解锁(SG) | 解锁(US) | 解锁(SG) | 解锁(SG) |
-| US美国01 | 430ms | 1965ms | 解锁(US) | 解锁(US) | 解锁(US) | 解锁(US) |
-| TW台湾10 | 258ms | 1085ms | 解锁(GB) | 解锁(GB) | 失败 | 解锁(TW) |
-| HK香港18 | 282ms | 1648ms | N/A | N/A | 失败 | N/A |
-
-这些数值是延迟，不是下载速度。平台地区沿用检测结果，未根据节点名称改写；N/A 表示图中未给出可判定结果，不能当成解锁成功。检测使用的账号、内容样本和复测次数未记录，也不能从拓扑图推导带宽。
-
 <a id="kuaili-related-guides"></a>
 
 ## 快狸(KuaiLi)VPN常见问题与继续比较
@@ -88,12 +74,6 @@
 ### 快狸(KuaiLi)VPN年付小包和月付小包怎么选？
 
 年付小包每月提供 30GB，需要一次支付 ¥120；月付小包提供 50GB，价格为 ¥15。低频长期使用可比较年付小包，希望先按月尝试则可核对月付小包。
-
-<a id="kuaili-speed-test-availability"></a>
-
-### 快狸(KuaiLi)VPN页面有实际测速记录吗？
-
-当前页面只有网络拓扑和流媒体解锁记录，没有有效的实际测速图，因此不能据此判断本地速度。购买前应结合自己的运营商、地区和常用时段测试。
 
 还可比较同样提供低流量入门方案的[二猫云](https://eoht.net/serve/airport/2mao)和[一翻云](https://eoht.net/serve/airport/1fly)，并查看[机场三天测试指南](https://eoht.net/serve/routes/choose-guide)、[流媒体观影指南](https://eoht.net/streaming/summary)及[AI 使用指南](https://eoht.net/ai/summary)。
 
