@@ -10,8 +10,11 @@
 > <a href="https://eoht.net/serve/airport/kuaili" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#kuaili-vpn-plans) · [查看拓扑与解锁](#kuaili-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年付小包 ¥120/年、30GB/月；希望按月付款可看 ¥15/月、50GB 的方案。
+> - **专属 8 折码**：`eoht66`，全场可用，年付小包折后 ¥96/年。
+> - **新老用户 8 折码**：`kl888`，全场可用。
+> - **三年付 6 折码**：`kuaili101`。
+> - **新老用户 9 折码**：`kuaili996`，适用年付套餐可叠加。
 > - **客户端**：提供通用订阅，支持 Clash、Sing-box 和 Shadowrocket 等客户端。
-> - **优惠码**：`eoht66` 全场 8 折，年付小包用码后 ¥96/年。新老用户可用 `kl888` 享 8 折，三年付用 `kuaili101` 享 6 折。
 >
 
 快狸（KuaiLi）的周期套餐覆盖 30GB 至 1TB/月。
